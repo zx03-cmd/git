@@ -1,9 +1,48 @@
-# OS
+# ---- Dependencies ----
+# No trailing slash: matches both the node_modules directory and any stray
+# file that happens to carry that name.
+node_modules
+bower_components
+jspm_packages
+
+# ---- Environment / secrets ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---- Build output ----
+dist/
+build/
+out/
+.next/
+.nuxt/
+*.tsbuildinfo
+
+# ---- Logs / caches ----
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.cache/
+.parcel-cache/
+coverage/
+.nyc_output/
+
+# ---- OS ----
 Thumbs.db
+ehthumbs.db
 desktop.ini
 .DS_Store
+.AppleDouble
+.Spotlight-V100
+.Trashes
 
-# Editor
+# ---- Editors / IDEs ----
 .vscode/
 .idea/
 *.swp
+*.swo
+*~
