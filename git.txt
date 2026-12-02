@@ -2,3 +2,4 @@ commit提交里有discard--reset--revert分别用来撤销，退回，创建抵�
 branch分支--feature特性分支--在不同分支里可以分别工作并不影响主工作区--一般使用创建工作树worktree，最后修改完在合并分支剧进主干再删除分支使用git merge --ff-only
 然后再删除git worktree remove ##删除 .worktrees/git-worktree 再git branch -d  ##删除 worktree 分支，最后删除空目录： rmdir .worktrees ##删掉空目录
 cherry pick可以分别选择文件commit.
+rebase
